@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Model files (large files - keep only examples)
+*.h5
+*.pkl
+!public_key.pkl
+
+# Keep example files in encrypted_models and test_results
+# But ignore new generated files
+encrypted_models/*.h5
+encrypted_models/*.json
+encrypted_models/*.pkl
+!encrypted_models/encrypted_fraud_detection_initial_*.h5
+!encrypted_models/encrypted_training_metrics_*.json
+!encrypted_models/encryption_keys_*.pkl
+
+test_results/*.json
+!test_results/evaluation_results_*.json
+
+# Data files
+*.csv
+*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

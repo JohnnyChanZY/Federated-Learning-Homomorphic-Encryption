@@ -1,0 +1,202 @@
+[
+  {
+    "round": 1,
+    "accuracy": 0.936267813816903,
+    "precision": 0.15241163779487135,
+    "recall": 0.8570710739069363,
+    "f1_score": 0.25874409626198613,
+    "loss": 0.006763748572771267,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 2,
+    "accuracy": 0.9214054919103266,
+    "precision": 0.1370820679769589,
+    "recall": 0.9476596082306219,
+    "f1_score": 0.23935645001330144,
+    "loss": 0.005553801206546749,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 3,
+    "accuracy": 0.9198927304739826,
+    "precision": 0.13696768929895126,
+    "recall": 0.9658612144491887,
+    "f1_score": 0.23970800679475088,
+    "loss": 0.004301829872562739,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 4,
+    "accuracy": 0.8691859682991988,
+    "precision": 0.09023158008147646,
+    "recall": 0.9963070234588507,
+    "f1_score": 0.16543709864636924,
+    "loss": 0.005271167447415874,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 5,
+    "accuracy": 0.9102464612478278,
+    "precision": 0.12663267597251043,
+    "recall": 0.9924692306802032,
+    "f1_score": 0.2244175941299227,
+    "loss": 0.004700414194472855,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 6,
+    "accuracy": 0.9007966661592363,
+    "precision": 0.11608200666761381,
+    "recall": 0.9962067939066082,
+    "f1_score": 0.2078064877587459,
+    "loss": 0.0043878674295464,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 7,
+    "accuracy": 0.8934882750722044,
+    "precision": 0.10906045314103635,
+    "recall": 0.9977940799017093,
+    "f1_score": 0.19652532008535198,
+    "loss": 0.0047192075363293754,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 8,
+    "accuracy": 0.9228101727749395,
+    "precision": 0.14498728643684275,
+    "recall": 0.993992793514917,
+    "f1_score": 0.2527232619301042,
+    "loss": 0.0040191505638070375,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 9,
+    "accuracy": 0.8922604050573385,
+    "precision": 0.10775587031594579,
+    "recall": 0.9963180796405819,
+    "f1_score": 0.19438413345735542,
+    "loss": 0.004705080867612211,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 10,
+    "accuracy": 0.9409632615309528,
+    "precision": 0.1798329528963991,
+    "recall": 0.9832961444476925,
+    "f1_score": 0.30368692826164534,
+    "loss": 0.003268545350410747,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 11,
+    "accuracy": 0.9288612113455794,
+    "precision": 0.15516982409433824,
+    "recall": 0.993992793514917,
+    "f1_score": 0.26811643004721886,
+    "loss": 0.003968216936096764,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 12,
+    "accuracy": 0.9256097568429159,
+    "precision": 0.14991861410214233,
+    "recall": 0.9963180796405819,
+    "f1_score": 0.2602686683821319,
+    "loss": 0.0038044785795029873,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 13,
+    "accuracy": 0.9415329877254618,
+    "precision": 0.18209433879832373,
+    "recall": 0.9886760245868111,
+    "f1_score": 0.3071268922048075,
+    "loss": 0.0034788055023710403,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 14,
+    "accuracy": 0.9145293364354952,
+    "precision": 0.13242162017619558,
+    "recall": 0.9970560797711456,
+    "f1_score": 0.23362938340084222,
+    "loss": 0.004411749515654355,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 15,
+    "accuracy": 0.9403836762020662,
+    "precision": 0.17956006222754972,
+    "recall": 0.9878743012958601,
+    "f1_score": 0.30335835446350756,
+    "loss": 0.003427809306902354,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 16,
+    "accuracy": 0.9342442692152284,
+    "precision": 0.16550202517854407,
+    "recall": 0.9924611503868028,
+    "f1_score": 0.28335956994650796,
+    "loss": 0.0035464763363198437,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 17,
+    "accuracy": 0.9462578816516506,
+    "precision": 0.19534293730020053,
+    "recall": 0.9870806582983095,
+    "f1_score": 0.32554175189445267,
+    "loss": 0.003124426566551696,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 18,
+    "accuracy": 0.9468963927198544,
+    "precision": 0.19809441791217874,
+    "recall": 0.9894059444239743,
+    "f1_score": 0.3293629694245954,
+    "loss": 0.003030733923271587,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 19,
+    "accuracy": 0.9568570025961305,
+    "precision": 0.2294906403779609,
+    "recall": 0.9702923374552089,
+    "f1_score": 0.3706143178401492,
+    "loss": 0.0028108919950971694,
+    "num_clients": 5,
+    "encrypted_mode": true
+  },
+  {
+    "round": 20,
+    "accuracy": 0.9641751965900681,
+    "precision": 0.26429876620068016,
+    "recall": 0.9603483325379852,
+    "f1_score": 0.4134771746517367,
+    "loss": 0.0021624101037743325,
+    "num_clients": 5,
+    "encrypted_mode": true
+  }
+]
